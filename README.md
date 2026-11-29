@@ -22,8 +22,8 @@
 
 نصب
 
-git clone https://github.com/Aghil-Echresh/aghil-terminal-helper.git
-cd aghil-terminal-helper
+git clone https://github.com/Aghil-Echresh/tem-termux-v2.git
+cd tem-termux-v2
 bash install.sh
 
 بعد اجرا کن:
@@ -39,3 +39,10 @@ bash uninstall.sh
 MIT License
 
 Copyright (c) 2026 Aghil Echresh
+
+
+---
+
+## صفحهٔ معرفی HTML
+
+[مشاهدهٔ فایل معرفی پروژه](./project.html)
